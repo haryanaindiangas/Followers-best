@@ -1,0 +1,18 @@
+<button onclick="showQR()">Recharge ₹99</button>
+
+<div id="qrBox" style="display:none;">
+  <h3>Pay ₹99</h3>
+  <img src="your-qr-image.jpg" width="300">
+  <p>UPI ID: 7027080269@ptyes</p>
+
+  <input type="text" placeholder="Enter UTR Number">
+  <button>Submit</button>
+
+  <p>Payment submitted. Waiting for verification.</p>
+</div>
+
+<script>
+function showQR(){
+   document.getElementById("qrBox").style.display="block";
+}
+</script>
